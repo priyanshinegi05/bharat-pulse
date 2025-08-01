@@ -1,0 +1,1778 @@
+/* Government Dashboard Styles - Bharat Pulse Theme */
+.gov-dashboard {
+  width: 100%;
+  min-height: 100vh;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  padding: 0.5rem; /* Reduced from default to minimize spacing */
+}
+
+/* Government Header */
+.gov-header {
+  background: #ffffff;
+  border-bottom: 2px solid #e2e8f0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.gov-header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.gov-logo-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ashoka-chakra {
+  font-size: 2rem;
+  color: #ff6b35;
+  font-weight: bold;
+}
+
+.gov-department {
+  display: flex;
+  flex-direction: column;
+}
+
+.dept-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  line-height: 1.2;
+}
+
+.dept-subtitle {
+  font-size: 0.8rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.motto {
+  font-size: 0.7rem;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.gov-center-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.center-dept {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+  text-align: center;
+}
+
+.gov-right-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.25rem;
+}
+
+.bharat-pulse-logo {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #ff6b35;
+  letter-spacing: 0.1em;
+}
+
+.logo-subtitle {
+  font-size: 0.7rem;
+  color: #6b7280;
+  font-weight: 500;
+  text-align: right;
+}
+
+/* Navigation Tabs */
+.gov-nav-tabs {
+  display: flex;
+  background: #f1f5f9;
+  padding: 0 2rem;
+}
+
+.nav-tab {
+  padding: 1rem 2rem;
+  background: none;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.nav-tab:hover {
+  color: #ff6b35;
+  background: rgba(255, 107, 53, 0.05);
+}
+
+.nav-tab.active {
+  color: #ff6b35;
+  background: #ffffff;
+  border-bottom-color: #ff6b35;
+}
+
+/* Main Content Layout */
+.gov-main-content {
+  display: flex;
+  min-height: calc(100vh - 140px);
+}
+
+/* Sidebar */
+.gov-sidebar {
+  width: 250px;
+  background: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  padding: 2rem 1rem;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-section {
+  margin-bottom: 2rem;
+}
+
+.sidebar-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.year-selector {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: #ffffff;
+  color: #374151;
+  cursor: pointer;
+}
+
+.year-selector:focus {
+  outline: none;
+  border-color: #ff6b35;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.sidebar-nav-btn {
+  padding: 0.75rem 1rem;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #64748b;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.sidebar-nav-btn:hover {
+  background: rgba(255, 107, 53, 0.05);
+  color: #ff6b35;
+}
+
+.sidebar-nav-btn.active {
+  background: #ff6b35;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Dashboard Content */
+.gov-dashboard-content {
+  flex: 1;
+  padding: 2rem;
+  background: #f8fafc;
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+/* Metrics Grid */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.metric-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  overflow: hidden;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.metric-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.metric-card.primary {
+  border-left: 4px solid #ff6b35;
+  background: linear-gradient(135deg, #ffffff 0%, #fef7f0 100%);
+}
+
+.metric-header {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.metric-value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  line-height: 1.2;
+}
+
+.metric-subtitle {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.metric-progress {
+  margin-top: 1rem;
+}
+
+.progress-bar {
+  height: 6px;
+  background: linear-gradient(90deg, #ff6b35, #f7931e);
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+/* Application Modes */
+.modes-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.mode-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.mode-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.mode-header {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.mode-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1rem;
+}
+
+.mode-progress {
+  display: flex;
+  justify-content: center;
+}
+
+.progress-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  position: relative;
+}
+
+.progress-circle::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+/* Charts Section */
+.charts-section {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.chart-container {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.chart-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.map-container {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.world-map-placeholder {
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  border: 2px dashed #cbd5e1;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.world-map-placeholder:hover {
+  border-color: #ff6b35;
+  background: linear-gradient(135deg, #fef7f0, #f1f5f9);
+}
+
+.map-content h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.map-content p {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+/* Map Features */
+.map-features {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.map-feature {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 107, 53, 0.1);
+}
+
+.feature-icon {
+  font-size: 1.2rem;
+  width: 24px;
+  text-align: center;
+}
+
+.explore-map-btn {
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.explore-map-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+/* Partners Section */
+.partners-section {
+  margin-bottom: 2rem;
+}
+
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+  gap: 1.5rem;
+}
+
+.partners-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.partners-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.partner-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.9rem;
+  gap: 1rem;
+}
+
+.partner-item:last-child {
+  border-bottom: none;
+}
+
+.partner-name {
+  color: #374151;
+  font-weight: 500;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.partner-value {
+  color: #ff6b35;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: visible;
+}
+
+/* Global Footprint Section */
+.footprint-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.footprint-section h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.footprint-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.footprint-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.footprint-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.footprint-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.footprint-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  background: #ffffff;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+}
+
+.stat-value {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ff6b35;
+}
+
+.stat-label {
+  font-size: 0.8rem;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* Dashboard Footer */
+.dashboard-footer {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.footer-note {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: #fef3c7;
+  border: 1px solid #fbbf24;
+  border-radius: 6px;
+}
+
+.footer-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #9ca3af;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+/* Loading Styles */
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 1.5rem;
+  color: #6b7280;
+  font-size: 1.1rem;
+  padding: 2rem;
+}
+
+.loading-spinner {
+  width: 60px;
+  height: 60px;
+  border: 3px solid #e2e8f0;
+  border-top: 3px solid #ff6b35;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .gov-main-content {
+    gap: 1.5rem;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+  }
+  
+  .modes-section {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.25rem;
+  }
+  
+  .partners-grid {
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .gov-main-content {
+    flex-direction: column;
+  }
+  
+  .gov-sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1rem;
+  }
+  
+  .sidebar-nav {
+    flex-direction: row;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .charts-section {
+    grid-template-columns: 1fr;
+  }
+  
+  .gov-header-top {
+    padding: 1.5rem;
+  }
+  
+  .gov-department {
+    font-size: 0.9rem;
+  }
+  
+  .dept-name {
+    font-size: 1.1rem;
+  }
+  
+  .dept-subtitle {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .gov-header-top {
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+  }
+  
+  .gov-logo-section,
+  .gov-center-logo,
+  .gov-right-logo {
+    display: none;
+  }
+  
+  .gov-nav-tabs {
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
+  
+  .nav-tab {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    min-width: auto;
+  }
+  
+  .gov-dashboard-content {
+    padding: 1rem;
+  }
+  
+  .dashboard-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .modes-section {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .partners-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .partners-card {
+    padding: 1rem;
+  }
+  
+  .footer-info {
+    font-size: 0.8rem;
+    padding: 0.75rem;
+  }
+  
+  .sidebar-nav {
+    flex-direction: row;
+    gap: 0.5rem;
+  }
+  
+  .sidebar-nav-btn {
+    font-size: 0.75rem;
+    padding: 0.5rem 0.75rem;
+  }
+  
+  .year-selector {
+    font-size: 0.8rem;
+    padding: 0.5rem;
+  }
+
+  .bharat-pulse-logo,
+  .logo-subtitle {
+    display: none;
+  }
+
+  .dept-name,
+  .dept-subtitle {
+    display: none;
+  }
+
+  .ashoka-chakra {
+    display: none;
+  }
+
+  /* Chart improvements for mobile */
+  .charts-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .charts-section .chart-container {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .mobile-pie-chart {
+    width: 100% !important;
+    height: 200px !important;
+  }
+
+  .line-chart-section {
+    margin-top: 2rem;
+  }
+
+  .line-chart-section .recharts-wrapper {
+    height: 300px !important;
+  }
+
+  .recharts-legend-wrapper {
+    margin-top: 1rem;
+  }
+
+  /* Optimize legend for mobile - one line layout */
+  .recharts-legend-item {
+    display: inline-block !important;
+    margin-right: 8px !important;
+    font-size: 10px !important;
+    white-space: nowrap !important;
+  }
+
+  .recharts-legend-item-text {
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .gov-header-top {
+    padding: 0.5rem;
+  }
+  
+  .gov-department {
+    text-align: center;
+  }
+  
+  .dept-name {
+    font-size: 1rem;
+  }
+  
+  .dept-subtitle {
+    font-size: 0.7rem;
+  }
+  
+  .gov-nav-tabs {
+    gap: 0.25rem;
+    padding: 0.25rem;
+  }
+  
+  .nav-tab {
+    font-size: 0.7rem;
+    padding: 0.4rem 0.6rem;
+  }
+  
+  .gov-dashboard-content {
+    padding: 0.75rem;
+  }
+  
+  .dashboard-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .metric-card,
+  .mode-card {
+    padding: 1rem;
+    min-height: 100px;
+  }
+  
+  .partners-card {
+    padding: 0.75rem;
+  }
+  
+  .partner-item {
+    padding: 0.5rem 0;
+    font-size: 0.8rem;
+  }
+  
+  .partner-value {
+    font-size: 0.8rem;
+  }
+  
+  .sidebar-nav-btn {
+    font-size: 0.7rem;
+    padding: 0.4rem 0.6rem;
+  }
+  
+  .year-selector {
+    font-size: 0.75rem;
+    padding: 0.4rem;
+  }
+
+  .bharat-pulse-logo,
+  .logo-subtitle {
+    display: none;
+  }
+
+  .dept-name,
+  .dept-subtitle {
+    display: none;
+  }
+
+  .ashoka-chakra {
+    display: none;
+  }
+
+  /* Maintain side-by-side layout for smaller screens */
+  .partners-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .charts-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  .charts-section .chart-container {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .mobile-pie-chart {
+    width: 100% !important;
+    height: 180px !important;
+  }
+
+  .line-chart-section {
+    margin-top: 3.5rem;
+  }
+
+  .line-chart-section .recharts-wrapper {
+    height: 350px !important;
+  }
+
+  .recharts-legend-wrapper {
+    margin-top: 1.5rem;
+  }
+
+  /* Optimize legend for smaller screens */
+  .recharts-legend-item {
+    display: inline-block !important;
+    margin-right: 6px !important;
+    font-size: 9px !important;
+    white-space: nowrap !important;
+  }
+
+  .recharts-legend-item-text {
+    font-size: 9px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .gov-header-top {
+    padding: 0.25rem;
+  }
+  
+  .gov-nav-tabs {
+    gap: 0.2rem;
+    padding: 0.2rem;
+  }
+  
+  .nav-tab {
+    font-size: 0.65rem;
+    padding: 0.3rem 0.5rem;
+  }
+  
+  .gov-dashboard-content {
+    padding: 0.5rem;
+  }
+  
+  .dashboard-title {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .metric-card,
+  .mode-card {
+    padding: 0.75rem;
+    min-height: 80px;
+  }
+
+  .partners-card {
+    padding: 0.5rem;
+  }
+
+  .partner-item {
+    padding: 0.4rem 0;
+    font-size: 0.75rem;
+  }
+
+  .partner-value {
+    font-size: 0.75rem;
+  }
+
+  .sidebar-nav-btn {
+    font-size: 0.65rem;
+    padding: 0.3rem 0.5rem;
+  }
+
+  .year-selector {
+    font-size: 0.7rem;
+    padding: 0.3rem;
+  }
+
+  .bharat-pulse-logo,
+  .logo-subtitle {
+    display: none;
+  }
+
+  .dept-name,
+  .dept-subtitle {
+    display: none;
+  }
+
+  .ashoka-chakra {
+    display: none;
+  }
+
+  /* Maintain side-by-side layout for smallest screens */
+  .partners-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .charts-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .charts-section .chart-container {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .mobile-pie-chart {
+    width: 100% !important;
+    height: 160px !important;
+  }
+
+  .line-chart-section {
+    margin-top: 4rem;
+  }
+
+  .line-chart-section .recharts-wrapper {
+    height: 400px !important;
+  }
+
+  .recharts-legend-wrapper {
+    margin-top: 2rem;
+  }
+
+  /* Optimize legend for smallest screens */
+  .recharts-legend-item {
+    display: inline-block !important;
+    margin-right: 4px !important;
+    font-size: 8px !important;
+    white-space: nowrap !important;
+  }
+
+  .recharts-legend-item-text {
+    font-size: 8px !important;
+  }
+}
+
+/* Mobile Analytics Optimization - Charts, Graphs, and Data */
+@media (max-width: 768px) {
+  /* Optimize chart heights for mobile - keep them readable */
+  .recharts-wrapper {
+    height: 300px !important;
+  }
+  
+  /* Make pie charts appropriately sized for mobile */
+  .recharts-pie-chart {
+    transform: scale(0.9);
+    transform-origin: center;
+  }
+  
+  /* Keep font sizes readable */
+  .recharts-text {
+    font-size: 12px !important;
+  }
+  
+  /* Keep tooltips readable */
+  .recharts-tooltip-wrapper {
+    font-size: 13px !important;
+  }
+  
+  /* Keep legend font size readable */
+  .recharts-legend-wrapper {
+    font-size: 13px !important;
+  }
+  
+  /* Keep axis labels readable */
+  .recharts-cartesian-axis-tick-value {
+    font-size: 12px !important;
+  }
+  
+  /* Improve line chart readability on mobile */
+  .line-chart-section .recharts-wrapper {
+    height: 350px !important;
+  }
+  
+  /* Better legend positioning */
+  .recharts-legend-wrapper {
+    margin-top: 1.5rem !important;
+    margin-bottom: 1rem !important;
+  }
+  
+  /* Improve legend readability */
+  .recharts-legend-item {
+    margin-right: 12px !important;
+    font-size: 11px !important;
+  }
+  
+  /* Better chart margins */
+  .recharts-cartesian-axis {
+    margin: 8px 0 !important;
+  }
+  
+  /* Improve chart container spacing on mobile */
+  .line-chart-section {
+    margin-bottom: 2rem;
+  }
+  
+  /* Better tooltip positioning */
+  .recharts-tooltip-wrapper {
+    font-size: 12px !important;
+  }
+  
+  /* Improve chart title readability */
+  .chart-title {
+    font-size: 1.1rem !important;
+    margin-bottom: 1rem !important;
+  }
+  
+  /* Reduce chart container padding */
+  .chart-container {
+    padding: 0.75rem;
+  }
+  
+  /* Keep chart titles readable */
+  .chart-title {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  /* Reduce metric card values for mobile */
+  .metric-value {
+    font-size: 1.5rem;
+  }
+  
+  /* Make partner items more compact */
+  .partner-item {
+    padding: 0.5rem 0;
+    font-size: 0.8rem;
+  }
+  
+  /* Reduce footprint stats font size */
+  .stat-value {
+    font-size: 1rem;
+  }
+  
+  .stat-label {
+    font-size: 0.7rem;
+  }
+  
+  /* Make progress circles smaller */
+  .progress-circle {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .progress-circle::before {
+    width: 45px;
+    height: 45px;
+  }
+  
+  /* Reduce mode values */
+  .mode-value {
+    font-size: 1.2rem;
+  }
+  
+  /* Minimize world map card for mobile */
+  .map-container {
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .world-map-placeholder {
+    padding: 1rem;
+  }
+  
+  .map-content h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .map-content p {
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .explore-map-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.8rem;
+  }
+  
+  /* Hide map features on mobile */
+  .map-features {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Optimize chart heights for small screens - keep readable */
+  .recharts-wrapper {
+    height: 250px !important;
+  }
+  
+  /* Make pie charts appropriately sized */
+  .recharts-pie-chart {
+    transform: scale(0.85);
+  }
+  
+  /* Keep font sizes readable */
+  .recharts-text {
+    font-size: 11px !important;
+  }
+  
+  .recharts-tooltip-wrapper {
+    font-size: 12px !important;
+  }
+  
+  .recharts-legend-wrapper {
+    font-size: 12px !important;
+  }
+  
+  .recharts-cartesian-axis-tick-value {
+    font-size: 11px !important;
+  }
+  
+  /* Reduce chart container padding */
+  .chart-container {
+    padding: 0.5rem;
+  }
+  
+  /* Keep chart titles readable */
+  .chart-title {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Further reduce metric values */
+  .metric-value {
+    font-size: 1.25rem;
+  }
+  
+  /* Make partner items more compact */
+  .partner-item {
+    padding: 0.4rem 0;
+    font-size: 0.75rem;
+  }
+  
+  /* Further reduce footprint stats */
+  .stat-value {
+    font-size: 0.9rem;
+  }
+  
+  .stat-label {
+    font-size: 0.65rem;
+  }
+  
+  /* Make progress circles even smaller */
+  .progress-circle {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .progress-circle::before {
+    width: 38px;
+    height: 38px;
+  }
+  
+  /* Further reduce mode values */
+  .mode-value {
+    font-size: 1rem;
+  }
+  
+  /* Optimize line chart height */
+  .line-chart-section .recharts-wrapper {
+    height: 300px !important;
+  }
+  
+  /* Optimize ResponsiveContainer height */
+  .line-chart-responsive {
+    height: 250px !important;
+  }
+  
+  /* Make pie chart containers appropriately sized */
+  .pie-chart-container {
+    transform: scale(0.85);
+    transform-origin: center;
+  }
+  
+  /* Mobile pie chart optimization */
+  .mobile-pie-chart {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Further minimize world map card */
+  .map-container {
+    padding: 0.4rem;
+    margin-bottom: 0.75rem;
+  }
+  
+  .world-map-placeholder {
+    padding: 0.75rem;
+  }
+  
+  .map-content h4 {
+    font-size: 0.9rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  .map-content p {
+    font-size: 0.75rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .explore-map-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.75rem;
+  }
+  
+  /* Hide map features on mobile */
+  .map-features {
+    display: none;
+  }
+}
+
+@media (max-width: 360px) {
+  /* Smallest screens - keep charts readable */
+  .recharts-wrapper {
+    height: 200px !important;
+  }
+  
+  /* Make pie charts appropriately sized */
+  .recharts-pie-chart {
+    transform: scale(0.8);
+  }
+  
+  /* Keep font sizes readable */
+  .recharts-text {
+    font-size: 10px !important;
+  }
+  
+  .recharts-tooltip-wrapper {
+    font-size: 11px !important;
+  }
+  
+  .recharts-legend-wrapper {
+    font-size: 11px !important;
+  }
+  
+  .recharts-cartesian-axis-tick-value {
+    font-size: 10px !important;
+  }
+  
+  /* Minimal chart container padding */
+  .chart-container {
+    padding: 0.4rem;
+  }
+  
+  /* Keep chart titles readable */
+  .chart-title {
+    font-size: 0.8rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  /* Minimal metric values */
+  .metric-value {
+    font-size: 1.1rem;
+  }
+  
+  /* Minimal partner items */
+  .partner-item {
+    padding: 0.3rem 0;
+    font-size: 0.7rem;
+  }
+  
+  /* Minimal footprint stats */
+  .stat-value {
+    font-size: 0.8rem;
+  }
+  
+  .stat-label {
+    font-size: 0.6rem;
+  }
+  
+  /* Minimal progress circles */
+  .progress-circle {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .progress-circle::before {
+    width: 30px;
+    height: 30px;
+  }
+  
+  /* Minimal mode values */
+  .mode-value {
+    font-size: 0.9rem;
+  }
+  
+  /* Optimize line chart height */
+  .line-chart-section .recharts-wrapper {
+    height: 250px !important;
+  }
+  
+  /* Optimize ResponsiveContainer height */
+  .line-chart-responsive {
+    height: 200px !important;
+  }
+  
+  /* Make pie chart containers appropriately sized */
+  .pie-chart-container {
+    transform: scale(0.8);
+  }
+  
+  /* Minimize world map card for smallest screens */
+  .map-container {
+    padding: 0.3rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .world-map-placeholder {
+    padding: 0.5rem;
+  }
+  
+  .map-content h4 {
+    font-size: 0.8rem;
+    margin-bottom: 0.3rem;
+  }
+  
+  .map-content p {
+    font-size: 0.7rem;
+    margin-bottom: 0.4rem;
+  }
+  
+  .explore-map-btn {
+    padding: 0.3rem 0.6rem;
+    font-size: 0.7rem;
+  }
+  
+  /* Hide map features on mobile */
+  .map-features {
+    display: none;
+  }
+
+  /* Hide specific elements on mobile */
+  .bharat-pulse-logo,
+  .logo-subtitle,
+  .motto {
+    display: none;
+  }
+
+  /* Hide additional text elements on mobile */
+  .dept-name,
+  .dept-subtitle {
+    display: none;
+  }
+}
+
+/* Interactive Map Modal Styles */
+.mapModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.mapModalContent {
+  background: linear-gradient(135deg, #1e293b, #334155);
+  border-radius: 20px;
+  width: 90%;
+  max-width: 1200px;
+  max-height: 90vh;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  animation: slideIn 0.3s ease-out;
+}
+
+.mapHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  color: white;
+}
+
+.mapHeader h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.closeButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.mapControls {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  flex-wrap: wrap;
+}
+
+.controlButton {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #8fa1c1;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.controlButton:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.controlButton.active {
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  color: white;
+  border-color: #ff6b35;
+}
+
+.mapLegend {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  flex-wrap: wrap;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #8fa1c1;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.legendIcon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  color: white;
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideIn {
+  from { 
+    opacity: 0;
+    transform: translateY(-50px) scale(0.9);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .mapModalContent {
+    width: 95%;
+    max-height: 95vh;
+  }
+  
+  .mapHeader {
+    padding: 1rem;
+  }
+  
+  .mapHeader h2 {
+    font-size: 1.2rem;
+  }
+  
+  .mapControls {
+    padding: 0.75rem 1rem;
+    gap: 0.5rem;
+  }
+  
+  .controlButton {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+  }
+  
+  .mapLegend {
+    padding: 0.75rem 1rem;
+    gap: 1rem;
+  }
+  
+  .legendItem {
+    font-size: 0.8rem;
+  }
+}
+
+/* Chart Organization and Label Overlap Fixes */
+.recharts-line-curve {
+  stroke-width: 2px !important;
+}
+
+.recharts-dot {
+  stroke-width: 1px !important;
+}
+
+.recharts-active-dot {
+  stroke-width: 2px !important;
+}
+
+/* Prevent label overlap */
+.recharts-cartesian-axis-tick {
+  font-size: 11px !important;
+}
+
+.recharts-legend-item {
+  margin-right: 15px !important;
+}
+
+/* Improve chart spacing */
+.line-chart-section {
+  margin-bottom: 1.5rem;
+}
+
+/* Fix chart container spacing */
+.chart-container {
+  margin-bottom: 2rem;
+}
+
+/* Improve ResponsiveContainer spacing */
+.recharts-responsive-container {
+  margin-bottom: 1rem;
+}
+
+/* Better legend spacing */
+.recharts-legend-wrapper {
+  margin-top: 1rem !important;
+}
+
+/* Fix axis label spacing */
+.recharts-cartesian-axis-tick-value {
+  font-size: 11px !important;
+  transform: translateY(2px);
+}
+
+/* Better chart container organization */
+.charts-section {
+  gap: 2.5rem;
+}
+
+/* Improve pie chart spacing */
+.pie-chart-container {
+  margin-bottom: 1rem;
+}
+
+/* Better line chart section spacing */
+.line-chart-section {
+  margin-bottom: 2rem;
+}
+
+/* Fix ResponsiveContainer overflow */
+.recharts-responsive-container {
+  overflow: visible !important;
+}
+
+/* Mobile chart organization improvements */
+@media (max-width: 768px) {
+  .recharts-cartesian-axis-tick {
+    font-size: 10px !important;
+  }
+  
+  .recharts-legend-item {
+    margin-right: 10px !important;
+  }
+  
+  .recharts-line-curve {
+    stroke-width: 1.5px !important;
+  }
+  
+  .recharts-dot {
+    r: 4px !important;
+  }
+  
+  .recharts-active-dot {
+    r: 5px !important;
+  }
+  
+  /* Better mobile spacing */
+  .chart-container {
+    margin-bottom: 1.5rem;
+  }
+  
+  .recharts-legend-wrapper {
+    margin-top: 0.75rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .recharts-cartesian-axis-tick {
+    font-size: 9px !important;
+  }
+  
+  .recharts-legend-item {
+    margin-right: 8px !important;
+  }
+  
+  .recharts-line-curve {
+    stroke-width: 1px !important;
+  }
+  
+  .recharts-dot {
+    r: 3px !important;
+  }
+  
+  .recharts-active-dot {
+    r: 4px !important;
+  }
+  
+  /* Better small screen spacing */
+  .chart-container {
+    margin-bottom: 1rem;
+  }
+  
+  .recharts-legend-wrapper {
+    margin-top: 0.5rem !important;
+  }
+}
